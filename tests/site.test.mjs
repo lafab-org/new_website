@@ -126,7 +126,9 @@ function items(html) {
 }
 // The reading order of a built page, before and after its <h1>.
 const beforeTitle = (html) => items(html.split(/<h1\b/i)[0].replace(/^[\s\S]*?<body\b[^>]*>/i, ""));
-const afterTitle = (html) => items(html.replace(/^[\s\S]*?<h1\b[^>]*>[\s\S]*?<\/h1>/i, ""));
+const afterTitleAll = (html) => items(html.replace(/^[\s\S]*?<h1\b[^>]*>[\s\S]*?<\/h1>/i, ""));
+// The same, without the footer: what comes after the body is the footer's.
+const afterTitle = (html) => afterTitleAll(html.split(/<footer\b/i)[0]);
 // Whether `list` holds the items `expected`, in this order, maybe among others.
 const holdsInOrder = (list, expected) => {
   let from = 0;
@@ -367,7 +369,7 @@ test("every page has the header, with the logo and both menus in order", () => {
 // the first of its documents, to the end of the page. The sample pages
 // have no such link in their body.
 const footer = (page) => {
-  const list = afterTitle(built[page]);
+  const list = afterTitleAll(built[page]);
   const k = list.findLastIndex((i) => i.href === "/statuts" && i.text === "Statuts");
   return { list, k, items: k < 0 ? [] : list.slice(k) };
 };
@@ -735,7 +737,6 @@ const agendaSeances = () => {
   return { list, last };
 };
 
-// @dev43:unsure
 test("the agenda shows its articles in avant, then its séances grouped by day, in their order", async () => {
   // /ui/page-de-lagenda/ordre
   // /ui/page-de-lagenda/jours
@@ -821,7 +822,6 @@ function checkSeance(where, items, s) {
   if (!full) link(linkText);
 }
 
-// @dev43:unsure
 test("each séance of the agenda shows its cover, times, category, name and participation, as TiBillet gives it", async () => {
   // /operations/construire-le-site/seance
   // /ui/seance/ordre
@@ -933,7 +933,6 @@ const listFiles = (page, key) => {
   const m = source(page)?.[1].match(new RegExp(`^${key}:[ \\t]*\\r?\\n((?:[ \\t]+.*(?:\\r?\\n|$))*)`, "m"));
   return m ? [...m[1].matchAll(/^[ \t-]*fichier:\s*(.*)$/gm)].map((d) => unquote(d[1])) : [];
 };
-// @dev43:unsure
 test("an event or atelier page shows its illustrations after its body, each in a link to its photo, or nothing without", () => {
   // /ui/page-devenement/illustrations
   // /ui/page-datelier/illustrations
@@ -1013,7 +1012,6 @@ test("the events page shows a group per category with events, in order, each wit
   });
 });
 
-// @dev43:unsure
 test("the séances page shows, per category with events, each event sorted by title with its séances by day, or a text without", async () => {
   // /ui/page-des-seances-par-evenement/groupes
   const categories = JSON.parse(readFileSync(join("src", "_data", "categories.json"), "utf8"));
