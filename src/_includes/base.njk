@@ -36,5 +36,24 @@
     <h1>{{ title }}</h1>
     {{ content | safe }}
   </main>
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="/statuts">Statuts</a></li>
+        <li><a href="/reglement-interieur">Règlement intérieur</a></li>
+        <li><a href="/charte">Charte des usagers</a></li>
+        <li><a href="/rgpd">Protection des données personnelles</a></li>
+        <li><a href="/mentions-legales">Mentions légales</a></li>
+      </ul>
+    </nav>
+    <address>
+      {{ site.lieu }}<br>
+      <a href="mailto:contact@lafab.org">contact@lafab.org</a>
+    </address>
+    <div class="pied-membre">
+      <p>La Fabrique est membre de Tiers-Lieux Grand Est</p>
+      <a href="https://tierslieuxgrandest.org/"><img src="/photos/tlgelogo-couleur.png" alt="Tiers-Lieux Grand Est" sizes="7rem"></a>
+    </div>
+  </footer>
 </body>
 </html>
