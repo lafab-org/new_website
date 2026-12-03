@@ -10,8 +10,8 @@ s'imposent au texte, s'il y en a. Les textes entre backticks (`comme
 ceci`) figurent tels quels dans la page.
 
 Contraintes communes :
-- Le seul moyen de contact donné est `contact@lafab.org`, en lien
-  `mailto:`.
+- Le seul moyen de contact électronique donné est `contact@lafab.org`,
+  en lien `mailto:`. L'adresse postale du siège peut aussi être donnée.
 
 ## Page d'accueil
 
@@ -108,6 +108,32 @@ Contraintes :
   - les initiations, 30 € sur réservation, obligatoires avant d'utiliser
     certaines machines.
 - Un lien vers la page de l'évènement portes ouvertes.
+
+## Pages réglementaires
+
+Les statuts, le règlement intérieur, la charte des usagers, la
+protection des données personnelles et les mentions légales.
+
+Objectifs :
+- l'adhérent et le visiteur lisent le texte des statuts, du règlement
+  intérieur et de la charte des usagers ;
+- le visiteur sait qui édite et héberge le site, et comment
+  l'association traite les données personnelles.
+
+Contraintes :
+- Le texte des statuts et du règlement intérieur est celui de la
+  version ratifiée, sans changement, et la page donne la date de
+  l'assemblée générale qui l'a votée.
+- Le texte de la charte est celui de sa dernière version, sans
+  changement, et la page dit si le conseil d'administration l'a validée
+  ou si elle est à valider.
+- Les mentions légales donnent le propriétaire du site, son
+  responsable de la publication, son hébergeur et ses cookies.
+- La page de protection des données personnelles dit qui est
+  responsable du traitement, quelles données l'association collecte et
+  où le membre exerce ses droits.
+- Le moyen de contact est `contact@lafab.org`, en lien `mailto:`, comme
+  sur les autres pages.
 
 ## Page d'atelier
 

@@ -104,8 +104,10 @@
 
 ## Édition des pages et des ateliers
 
-- Les pages de la racine de `src/` et les ateliers se modifient dans
-  Pages CMS, sans création ni suppression.
+- Les pages de la racine de `src/`, hors les pages réglementaires, et
+  les ateliers se modifient dans Pages CMS, sans création ni suppression.
+- Les pages réglementaires de /ui/pages-reglementaires ne sont pas dans
+  Pages CMS : leur texte se modifie dans le dépôt.
 - Les blocs de la page d'accueil se modifient dans Pages CMS : l'éditeur
   en ajoute, en retire et les ordonne, et choisit la page d'un bloc
   `section` parmi les pages de la racine de `src/`.

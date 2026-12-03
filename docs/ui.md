@@ -88,6 +88,14 @@ la page de l'association sont dans /contents/page-de-lassociation.
 - [evenements] la section `Les évènements` de ses évènements, comme sur
   /ui/page-datelier.
 
+## Pages réglementaires
+
+À `/statuts`, `/reglement-interieur`, `/charte`, `/rgpd` et
+`/mentions-legales` : les pages `statuts.md`, `reglement-interieur.md`,
+`charte.md`, `rgpd.md` et `mentions-legales.md`, telles que
+/operations/construire-le-site/generee les rend. Les objectifs
+éditoriaux de ces pages sont dans /contents/pages-reglementaires.
+
 ## Page d'atelier
 
 À `/ateliers/<nom>` : la page `ateliers/<nom>.md` d'un atelier, telle que
