@@ -5,7 +5,7 @@ date: 2024-01-01
 
 ## Responsable du traitement
 
-Association La Fabrique — contact [chez] lafab.org
+Association La Fabrique - contact : [contact@lafab.org](mailto:contact@lafab.org)
 
 ## Données collectées
 
@@ -25,4 +25,4 @@ Les réservations et inscriptions aux activités sont gérées via [TiBillet](ht
 
 Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez d'un droit d'accès, de rectification, d'effacement et de portabilité de vos données.
 
-Pour exercer ces droits ou pour toute question relative à vos données personnelles, contactez-nous à **contact [chez] lafab.org**.
+Pour exercer ces droits ou pour toute question relative à vos données personnelles, contactez-nous à **[contact@lafab.org](mailto:contact@lafab.org)**.

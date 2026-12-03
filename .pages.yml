@@ -306,8 +306,9 @@ content:
     type: collection
     path: src
     subfolders: false
-    # The home page has its own entry, below.
-    exclude: [index.md]
+    # The home page has its own entry, below; the regulatory pages are
+    # edited in the repository only.
+    exclude: [index.md, statuts.md, reglement-interieur.md, charte.md, rgpd.md, mentions-legales.md]
     operations:
       create: false
       rename: false

@@ -5,6 +5,8 @@ date: 2018-04-07
 
 ## Règlement intérieur
 
+Version du 7 avril 2018, adoptée par l’Assemblée Générale.
+
 ### INTRODUCTION
 
 Ce présent règlement intérieur a pour but de compléter les statuts de l'association sans modifier ou altérer leur contenu. En cas de discordance, c’est la disposition prévue dans les statuts qui sera retenue.

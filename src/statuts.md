@@ -7,7 +7,7 @@ date: 2018-04-07
 
 Version du 7 avril 2018
 
-### FORME – OBJET – DÉNOMINATION SOCIALE - DURÉE – SIÈGE – MEMBRES
+### FORME - OBJET - DÉNOMINATION SOCIALE - DURÉE - SIÈGE - MEMBRES
 
 ### ARTICLE 1 : Nom et siège
 
@@ -364,7 +364,7 @@ Le Conseil d'Administration :
 
 1. assure l'exécution des décisions des Assemblées Générales et est investi des pouvoirs les plus étendus pour faire ou autoriser tous actes qui ne sont pas réservés aux dites Assemblées
 
-3. assume les fonctions de représentation légale, judiciaire et extra–judiciaire de l’association dans tous les actes de la vie civile. Il peut donner délégation à un de ses membres pour l'exercice de ses fonctions de représentation
+3. assume les fonctions de représentation légale, judiciaire et extra-judiciaire de l’association dans tous les actes de la vie civile. Il peut donner délégation à un de ses membres pour l'exercice de ses fonctions de représentation
 
 5. surveille la gestion des membres du Bureau et a toujours le droit de se faire rendre compte de leurs actes
 

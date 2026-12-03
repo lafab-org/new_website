@@ -13,7 +13,7 @@ Adresse du siège : 91 route des Romains, 67200 Strasbourg.
 
 ## Responsabilité éditoriale
 
-Le responsable de la publication est Joris R., secrétaire de l’association — contact [chez] lafab.org
+Le responsable de la publication est Joris R., secrétaire de l’association - contact : [contact@lafab.org](mailto:contact@lafab.org)
 
 ## Hébergement
 
