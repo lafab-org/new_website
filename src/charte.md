@@ -18,9 +18,9 @@ intérieur qui sera retenue.
 La charte des usagers de La Fabrique à jour est affichée dans les locaux de la
 Fabrique.
 
-# Usagers et fonctions
+## Usagers et fonctions
 
-## Membre
+### Membre
 
 Un membre est un adhérent de La Fabrique à jour de sa cotisation à l'association
 La Fabrique. À l’exception d’événements ponctuels particuliers, l’accès aux
@@ -32,7 +32,7 @@ L’adhésion donne le droit de vote à l’assemblée générale.
 L’adhésion est nominative et non cessible, des éléments prouvant l’identité de
 l’adhérent pourront être exigés.
 
-## Membre Actif
+### Membre Actif
 
 Les activités de La Fabrique sont portées par une équipe bénévole. Les membres
 sont vivement encouragés à prendre part à la vie de l’association et à s’y
@@ -45,7 +45,7 @@ conformément aux statuts, donne accès à des droits particuliers.
 Les membres actifs ont également accès aux ateliers à titre gratuit durant des
 créneaux horaires spécifiques qui leur sont réservés.
 
-## Référent / Clé2fab
+### Référent / Clé2fab
 
 Un référent est un membre mandaté par l’association pour encadrer une session
 d’ouverture. Il est responsable du bon déroulement des activités.
@@ -69,9 +69,9 @@ droits d’accès aux locaux de La Fabrique. Les référents peuvent également 
 de problème grave interrompre la session et demander aux membres présents de
 quitter les lieux.
 
-# Règles de fonctionnement
+## Règles de fonctionnement
 
-## Mise à disposition de moyens
+### Mise à disposition de moyens
 
 La Fabrique met à la disposition de ses membres des moyens matériels (espace,
 équipements) et humains (cours, conseils, bénévoles...). Ces moyens ont pour but
@@ -81,7 +81,7 @@ de permettre aux membres de réaliser leurs projets les plus variés possibles.
 demander à ce que l’association effectue une réalisation, c’est au membre
 d’utiliser les moyens disponibles pour le faire.**
 
-## Horaires et tarifs
+### Horaires et tarifs
 
 - Les horaires et tarifs sont affichés à l’entrée et sur le site internet.
 - Les horaires doivent être respectés. La fin des sessions est annoncée en
@@ -91,7 +91,7 @@ d’utiliser les moyens disponibles pour le faire.**
   matériaux, consommables et autres services ne sont enregistrés que lorsque le
   paiement est acquitté. La Fabrique ne fait pas crédit.
 
-## Nature des réalisations
+### Nature des réalisations
 
 La Fabrique accepte les réalisations de toutes sortes.
 La Fabrique accepte que les activités de ses adhérents soient à but lucratif ou
@@ -104,7 +104,7 @@ la mesure de ses possibilités.
 **L’association se réserve le droit d’interdire toute réalisation qu’elle juge
 dangereuse ou illégale.**
 
-## L’accès aux locaux
+### L’accès aux locaux
 
 L’adhérent se présente au référent/clé2fab dès son arrivée dans les locaux.
 
@@ -115,7 +115,7 @@ L’adhérent se présente au référent/clé2fab dès son arrivée dans les loc
 - Les espaces de stockage ne sont accessibles qu’aux référents et,
   exceptionnellement, aux membres accompagnés d’un référent.
 
-## L’accès aux machines
+### L’accès aux machines
 
 L'utilisation d'un équipement peut nécessiter une habilitation. Elle peut être
 donnée après une formation initiale obligatoire et/ou suite à une évaluation des
@@ -131,7 +131,7 @@ En cas de négligence avérée, une participation financière pourra être deman
 l’adhérent pour la réparation / remise en état / remplacement de l’outil ou de
 la machine endommagée.
 
-## Sécurité
+### Sécurité
 
 L’association peut prêter certains équipements de protection individuels (stock
 limité), l’acquisition d’autres équipements étant à la charge des membres.
@@ -147,12 +147,12 @@ de La Fabrique.
 L’adhérent doit prêter attention à porter une tenue adéquate pour travailler en
 atelier : vêtements près du corps, chaussures fermées, cheveux attachés, etc
 
-# Règles de vie collective
+## Règles de vie collective
 
 Les activités sont encadrées par au moins un référent à qui il convient de se
 présenter dès son arrivée.
 
-## Comportement
+### Comportement
 
 - Les membres, visiteurs ou invités de La Fabrique s’engagent à respecter la
   présente charte, le matériel et les personnes présentes, dans un esprit
@@ -165,7 +165,7 @@ présenter dès son arrivée.
 - Les locaux de La Fabrique sont non-fumeur.
 - La consommation d’alcool est interdite durant les sessions.
 
-## L'atelier et les machines
+### L'atelier et les machines
 
 Il est nécessaire de :
 
@@ -178,13 +178,13 @@ Il est nécessaire de :
   lieux dédiés).
 - Signaler tout problème constaté sur une machine à un responsable.
 
-## Les matériaux et consommables
+### Les matériaux et consommables
 
 - Les matières et consommables ont un coût. Si besoin, merci de vous adresser au
   référent.
 - Penser à vérifier l’adéquation des matériaux avec chaque machine.
 
-# Assurances et Responsabilités
+## Assurances et Responsabilités
 
 - L’assurance de La Fabrique couvre ses adhérents par rapport aux risques liés
   au bâtiment.
