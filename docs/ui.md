@@ -14,7 +14,7 @@ lien en cliquant dessus.
 - [titre] La page a un seul titre principal (`<h1>`) : son `title`.
 - [ordre] L'en-tête /ui/en-tete vient en premier, puis le titre
   principal, puis le corps de la page, ou, pour la page d'accueil, ses
-  blocs selon /ui/page-daccueil.
+  blocs selon /ui/page-daccueil, puis le pied de page /ui/pied-de-page.
 
 ## Icône du site
 
@@ -38,6 +38,25 @@ lien en cliquant dessus.
 
 Dans un menu, l'entrée qui mène à la page affichée est mise en
 évidence (not testable).
+
+## Pied de page
+
+[pied-de-page] Commun à toutes les pages, en dernier, dans cet ordre :
+- [documents] les documents de l'association :
+  - `Statuts`, vers `/statuts` ;
+  - `Règlement intérieur`, vers `/reglement-interieur` ;
+  - `Charte des usagers`, vers `/charte` ;
+  - `Protection des données personnelles`, vers `/rgpd` ;
+  - `Mentions légales`, vers `/mentions-legales` ;
+- [contact] le `lieu` du site, puis `contact@lafab.org`, en lien
+  `mailto:` ;
+- [membre] la phrase `La Fabrique est membre de Tiers-Lieux Grand Est`,
+  puis le logo de Tiers-Lieux Grand Est, `tlgelogo-couleur.png` de
+  `photos/`, avec le texte alternatif `Tiers-Lieux Grand Est`, en lien vers
+  `https://tierslieuxgrandest.org/`.
+
+Les objectifs éditoriaux du pied de page sont dans
+/contents/pied-de-page.
 
 ## Page d'accueil
 

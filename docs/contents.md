@@ -13,6 +13,18 @@ Contraintes communes :
 - Le seul moyen de contact électronique donné est `contact@lafab.org`,
   en lien `mailto:`. L'adresse postale du siège peut aussi être donnée.
 
+## Pied de page
+
+Objectifs :
+- le visiteur trouve, sur toute page, les documents qui régissent
+  l'association, l'adresse du lieu et le moyen d'écrire à l'association ;
+- il voit que La Fabrique appartient au réseau des tiers-lieux du Grand
+  Est, et peut aller sur le site du réseau.
+
+Contraintes :
+- La phrase `La Fabrique est membre de Tiers-Lieux Grand Est` précède le
+  logo.
+
 ## Page d'accueil
 
 Objectifs :

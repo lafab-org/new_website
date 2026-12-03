@@ -12,6 +12,12 @@
   que de défiler.
 - Sur un écran étroit, le menu principal passe sous le logo, sur sa
   propre ligne.
+- Le pied de page est discret : un texte plus petit que celui du corps,
+  séparé du corps par un filet orange. Sur un écran étroit, ses
+  éléments sont empilés, l'un sous l'autre, le logo de Tiers-Lieux
+  Grand Est en dernier ; sur un écran large, les documents, le lieu
+  avec le contact, et le logo avec sa phrase sont trois colonnes côte à
+  côte. Le logo est petit, de 4 rem de haut au plus.
 - Sur la page d'un article, d'un évènement ou d'un atelier, sa couverture est montrée
   entière, jamais recadrée ; dans la liste des actualités et les articles en avant, elle
   peut l'être.

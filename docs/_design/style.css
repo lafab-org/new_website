@@ -282,6 +282,39 @@ h2 {
   color: var(--orange);
 }
 
+/* Pied de page */
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1rem;
+  border-top: var(--filet) solid var(--orange);
+  font-size: 0.85rem;
+  color: var(--texte-estompe);
+}
+footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+footer a {
+  color: var(--texte);
+  text-decoration-color: var(--orange);
+}
+footer address {
+  font-style: normal;
+}
+.pied-membre p {
+  margin: 0;
+}
+.pied-membre img {
+  display: block;
+  height: 4rem;
+  width: auto;
+  margin-top: 0.5rem;
+}
+
 @container (min-width: 40rem) {
   .en-tete-haut,
   .menu-secondaire,
@@ -609,4 +642,13 @@ h2 {
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--accroche);
+}
+
+@container (min-width: 40rem) {
+  footer {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 1.5rem max(1rem, calc((100% - 60rem) / 2));
+  }
 }

@@ -52,3 +52,15 @@ verifier` already runs over every page.
   figure dans la commande de l'outil Bash elle-même, qui se tue. Garder
   le PID du processus au lancement (`$!`), ou chercher le PID par son
   port (`ss -ltnp`), puis `kill <pid>`.
+
+## Voir le site dans un navigateur
+
+- Pour voir une page construite, lancer `npm start` en arrière-plan, avec
+  `TIBILLET_FICHIER=./tests/tibillet.mjs` pour ne pas appeler TiBillet,
+  puis ouvrir `http://localhost:8080/<page>` avec le navigateur
+  Playwright (`browser_navigate`, `browser_take_screenshot`). Garder le
+  PID au lancement et l'arrêter à la fin, comme ci-dessus.
+- Ne pas lancer d'autre serveur (par exemple `python3 -m http.server`) :
+  l'outil Bash le refuse. Le navigateur Playwright refuse aussi les
+  adresses `file:`, donc les maquettes de `docs/_design/` ne s'y voient
+  pas : l'humain les ouvre dans son navigateur.
