@@ -3,3 +3,4 @@ _site/
 .env
 .cache/
 evenements-ignores.json
+.playwright-mcp/

@@ -1,5 +1,6 @@
 ---
 title: "STATUTS"
+layout: base.njk
 date: 2018-04-07
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Mentions légales"
+layout: base.njk
 date: 2015-10-19
 ---
 

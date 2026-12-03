@@ -30,6 +30,10 @@ const PHOTO_PAGES = ["actualites/2020-01-15-article-publie.md", "index.md"];
 // The alternative texts of the logo and of the placeholder of a cover.
 const LOGO = "La Fabrique - accueil";
 const PLACEHOLDER = "Photo à venir";
+// The phrase, the logo and the site of the membership of Tiers-Lieux Grand Est.
+const MEMBRE = "La Fabrique est membre de Tiers-Lieux Grand Est";
+const LOGO_TLGE = "Tiers-Lieux Grand Est";
+const URL_TLGE = "https://tierslieuxgrandest.org/";
 // In avant on the home page on the day of the build.
 const IN_AVANT_ACCUEIL = ["actualites/2020-02-10-article-en-avant-accueil.md"];
 // Put forward on the home page, but its mise en avant has ended.
@@ -357,6 +361,74 @@ test("every page has the header, with the logo and both menus in order", () => {
     { text: "L'association", href: "/association" },
   ];
   for (const p of all) assert.ok(holdsInOrder(beforeTitle(built[p]), expected), `${p}: header`);
+});
+
+// The footer of a built page: the items from the last link to /statuts,
+// the first of its documents, to the end of the page. The sample pages
+// have no such link in their body.
+const footer = (page) => {
+  const list = afterTitle(built[page]);
+  const k = list.findLastIndex((i) => i.href === "/statuts" && i.text === "Statuts");
+  return { list, k, items: k < 0 ? [] : list.slice(k) };
+};
+const isLogo = (i) => i?.alt === LOGO_TLGE && i.href === URL_TLGE;
+
+test("every page ends with the footer, after its body: the documents, the lieu and the contact, then the membership, the logo last", () => {
+  // /ui/pied-de-page/pied-de-page
+  // /ui/page/ordre
+  const site = JSON.parse(readFileSync(join("src", "_data", "site.json"), "utf8"));
+  for (const p of all) {
+    const { list, k, items: tail } = footer(p);
+    assert.ok(k >= 0, `${p}: no footer`);
+    assert.ok(holdsInOrder(tail, [
+      { text: "Mentions légales", href: "/mentions-legales" },
+      { text: site.lieu },
+      { text: "contact@lafab.org" },
+      { text: MEMBRE },
+    ]), `${p}: footer groups`);
+    assert.ok(isLogo(tail.at(-1)), `${p}: logo not last`);
+    // The last block of the home page, or the first line of the body.
+    const line = firstLine(p);
+    const after = p === "index.md" ? "Des réalisations" : line && text(line);
+    if (after) {
+      const body = list.findIndex((i) => i.text?.includes(after));
+      assert.ok(body >= 0 && body < k, `${p}: footer not after the body`);
+    }
+  }
+});
+
+test("the footer links to the five documents of the association, in order", () => {
+  // /ui/pied-de-page/documents
+  const expected = [
+    { text: "Statuts", href: "/statuts" },
+    { text: "Règlement intérieur", href: "/reglement-interieur" },
+    { text: "Charte des usagers", href: "/charte" },
+    { text: "Protection des données personnelles", href: "/rgpd" },
+    { text: "Mentions légales", href: "/mentions-legales" },
+  ];
+  for (const p of all) assert.ok(holdsInOrder(footer(p).items, expected), `${p}: documents`);
+});
+
+test("the footer gives the lieu of the site, then the contact in a mailto link", () => {
+  // /ui/pied-de-page/contact
+  const site = JSON.parse(readFileSync(join("src", "_data", "site.json"), "utf8"));
+  for (const p of all) {
+    assert.ok(holdsInOrder(footer(p).items, [
+      { text: site.lieu },
+      { text: "contact@lafab.org", href: "mailto:contact@lafab.org" },
+    ]), `${p}: lieu and contact`);
+  }
+});
+
+test("the footer says La Fabrique is a member of Tiers-Lieux Grand Est, then shows its logo in a link to its site", () => {
+  // /ui/pied-de-page/membre
+  // That the logo is the file of photos/ is observed by the test that
+  // every image of a built page is a file of the built site.
+  for (const p of all) {
+    const tail = footer(p).items;
+    const k = tail.findIndex((i) => i.text === MEMBRE);
+    assert.ok(k >= 0 && isLogo(tail[k + 1]), `${p}: membership then logo`);
+  }
 });
 
 // The blocks of the sample home page, in order, from its front matter.

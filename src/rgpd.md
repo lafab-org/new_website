@@ -1,5 +1,6 @@
 ---
 title: "Protection des données personnelles"
+layout: base.njk
 date: 2024-01-01
 ---
 

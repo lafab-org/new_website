@@ -1,5 +1,6 @@
 ---
 title: Charte des usagers de La Fabrique
+layout: base.njk
 date: 2025-02-15
 ---
 
