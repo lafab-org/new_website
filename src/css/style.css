@@ -758,6 +758,6 @@ main > .date {
     flex-direction: row;
     justify-content: space-between;
     gap: 2rem;
-    padding: 1.5rem max(1rem, calc((100% - 60rem) / 2));
+    padding: 1.5rem max(1rem, calc((100% - var(--largeur-texte)) / 2));
   }
 }

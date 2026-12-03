@@ -17,7 +17,6 @@ Chaque section va du plus au moins impactant.
 
 ## Pages et contenus pour les visiteurs
 
-- Pied de page : adresse, contact et liens utiles sur toutes les pages.
 - Ligne éditoriale : relire la page métallerie pour présenter La Fabrique comme un lieu où l'on participe, non comme un service.
 - Réunions de gestion et AG annuelle : leurs pages d'évènement, dans la catégorie « Vie de l'association ».
 - Reprise des anciennes actualités : les 82 nouvelles de l'ancien site, triées et nettoyées.
