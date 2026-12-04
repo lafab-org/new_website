@@ -13,7 +13,7 @@ Une page du site web, écrite sous forme de fichier source Markdown.
   page une fois construite, gabarit compris.
 - `images: set of /model/image`, les éléments `<img>` de la page une
   fois construite, gabarit compris.
-- `catégories: set of string`, les identifiants des catégories dont la
+- `categories: set of string`, les identifiants des catégories dont la
   page montre les évènements ; vide si son front matter n'en donne pas.
   - [categories] Chacun est l'identifiant d'une catégorie du site.
 
@@ -51,11 +51,11 @@ Une image d'une page construite.
 
 Une catégorie d'évènements, selon leur domaine.
 
-- `identifiant: string`, ce que désigne la `catégorie` d'un évènement.
+- `identifiant: string`, ce que désigne la `categorie` d'un évènement.
   - [identifiant] Deux catégories n'ont pas le même.
 - `nom: string`, son nom affiché.
 
-Les évènements d'une catégorie sont ceux dont la `catégorie` est son
+Les évènements d'une catégorie sont ceux dont la `categorie` est son
 identifiant.
 
 ## Atelier
@@ -80,7 +80,7 @@ atelier, avec sa couverture et ses illustrations dans
 
 Une page qui présente un évènement, avec ses informations pratiques et
 sa couverture et ses illustrations dans `evenements/photos/`. Son front
-matter donne `accroche`, `rendez-vous`, `horaire`, `prix`, `catégorie`,
+matter donne `accroche`, `rendez-vous`, `horaire`, `prix`, `categorie`,
 `couverture` et `illustrations` sous leurs noms, une photo par élément
 de `illustrations`.
 
@@ -90,7 +90,7 @@ de `illustrations`.
 - `horaire: string`, à quelle heure.
 - `prix: string`, ce qu'il coûte et à qui il est ouvert.
   - [renseigne] `rendez-vous`, `horaire` et `prix` sont non vides.
-- `catégorie: string`, la catégorie dont il relève.
+- `categorie: string`, la catégorie dont il relève.
   - [categorie] L'identifiant d'une catégorie du site.
 - `couverture: optional /model/photo`, la photo qui le représente.
 - `illustrations: list of /model/photo`, des photos de l'activité, dans
@@ -133,7 +133,7 @@ donne ses champs sous leurs noms, une photo par élément de `photos`.
 - `titre: string`, ce qu'elle est.
 - `date: date`, le jour où elle a été présentée.
 - `auteur: string`, qui l'a faite.
-- `catégories: set of string`, les identifiants des catégories dont
+- `categories: set of string`, les identifiants des catégories dont
   elle relève.
   - [categories] Chacun est l'identifiant d'une catégorie du site.
   - [une-categorie] Au moins une.
@@ -144,7 +144,7 @@ donne ses champs sous leurs noms, une photo par élément de `photos`.
 
 Une actualité de La Fabrique. Chaque fichier Markdown directement dans
 `actualites/` de `src/` est la page d'un article, avec ses photos dans
-`actualites/photos/`. Son front matter donne `résumé`, `couverture` et
+`actualites/photos/`. Son front matter donne `resume`, `couverture` et
 `mise-en-avant` sous leurs noms. Le corps de sa page peut montrer des
 photos de ce dossier, chacune par son chemin, comme le `fichier` d'une
 /model/photo, avec sa description pour texte alternatif (not testable).
@@ -156,7 +156,7 @@ Ses photos sont sa couverture et celles que montre son corps.
   `2026-11-17-nouveau-site.md`.
   - [date] Le nom de fichier commence par une date `AAAA-MM-JJ` valide,
     suivie de `-`.
-- `résumé: optional string`, ce dont il parle, en une ou deux phrases.
+- `resume: optional string`, ce dont il parle, en une ou deux phrases.
 - `couverture: optional /model/photo`, la photo qui le représente.
 - `mise-en-avant: optional /model/mise-en-avant`, où et quand d'autres
   pages le présentent.
@@ -164,10 +164,10 @@ Ses photos sont sa couverture et celles que montre son corps.
 Les articles en avant sur la page d'accueil, ou sur celle de l'agenda,
 sont, dans l'ordre des `articles` du site, ceux dont la mise en avant
 a `accueil`, ou `agenda`, dans ses `pages`, et dont le `jour` du site
-n'est ni avant le `début`, s'il y en a un, ni après la `fin`.
+n'est ni avant le `debut`, s'il y en a un, ni après la `fin`.
 
 Un article est publié si sa mise en avant, s'il en a une, n'a pas de
-`début` après le `jour` du site.
+`debut` après le `jour` du site.
 
 ## Mise en avant
 
@@ -176,12 +176,12 @@ temps. Le front matter de l'article donne ses champs sous leurs noms.
 
 - `pages: set of one of accueil, agenda`, les pages qui le présentent :
   la page d'accueil, la page de l'agenda.
-- `début: optional date`, le premier jour où elles le présentent ; sans
+- `debut: optional date`, le premier jour où elles le présentent ; sans
   début, dès qu'il est sur le site.
 - `fin: date`, le dernier jour où elles le présentent.
 - [valide] `pages` a au moins une page, chacune `accueil` ou `agenda` ;
-  `fin` et, s'il y en a un, `début` sont des dates `AAAA-MM-JJ` valides ;
-  `début` n'est pas après `fin`.
+  `fin` et, s'il y en a un, `debut` sont des dates `AAAA-MM-JJ` valides ;
+  `debut` n'est pas après `fin`.
 
 ## Photo
 
@@ -228,7 +228,7 @@ L'état : tout ce dont le site est fait.
     de cette page.
   - [image] L'adresse de chaque image d'une page est interne et désigne
     un fichier de `_site/`.
-- `catégories: list of /model/categorie`, toutes les catégories, dans
+- `categories: list of /model/categorie`, toutes les catégories, dans
   l'ordre où le site les présente. Elles sont dans le fichier
   `src/_data/categories.json`, qui donne pour chacune son identifiant et
   son nom, dans cet ordre.

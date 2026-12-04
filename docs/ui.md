@@ -218,7 +218,7 @@ nouvel onglet.
 éditoriaux sont dans /contents/page-des-evenements.
 
 [groupes] Après le corps de la page, un groupe par catégorie qui a des
-évènements, dans l'ordre des `catégories` du site : le nom de la
+évènements, dans l'ordre des `categories` du site : le nom de la
 catégorie en sous-titre, puis chacun de ses évènements, triés par
 titre, comme dans la section `Les évènements` de /ui/page-datelier.
 
@@ -230,7 +230,7 @@ titre, comme dans la section `Les évènements` de /ui/page-datelier.
 
 [groupes] Après le corps de la page, dans cet ordre :
 - un groupe par catégorie qui a des évènements, dans l'ordre des
-  `catégories` du site, son nom en sous-titre ;
+  `categories` du site, son nom en sous-titre ;
 - dans chaque groupe, chacun de ses évènements, triés par titre : son
   titre en sous-titre, en lien vers sa page, puis ses séances groupées
   par jour comme sur /ui/page-de-lagenda ; sans séance, le texte

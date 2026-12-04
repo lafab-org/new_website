@@ -67,7 +67,7 @@ Then:
   - pour jour et début, ceux de son `startDate` ;
   - pour fin, l'heure de son `endDate`, s'il en a un le même jour ;
   - pour catégorie, le premier de ses `keywords` dans l'ordre des
-    `catégories` du site ;
+    `categories` du site ;
   - pour évènement, celui dont le nom de fichier de la page, sans
     extension, est le premier de ses `keywords` à en nommer un, s'il y
     en a un ;
