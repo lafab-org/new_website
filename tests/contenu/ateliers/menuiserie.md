@@ -9,7 +9,7 @@ illustrations:
     description: Une paire de ciseaux sur un tissu
   - fichier: /ateliers/photos/exemple.jpg
     description: Une bobine de fil rouge
-catégories:
+categories:
   - bois
 ---
 Page d'atelier du contenu d'exemple.

@@ -1,7 +1,7 @@
 ---
 title: Atelier matériaux souples
 accroche: Accroche de l'atelier matériaux souples.
-catégories:
+categories:
   - matériaux-souples
 illustrations:
   - fichier: /ateliers/photos/exemple-2.jpg

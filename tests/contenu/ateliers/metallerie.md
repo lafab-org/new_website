@@ -4,7 +4,7 @@ accroche: Accroche de l'atelier métal.
 couverture:
   fichier: /ateliers/photos/exemple.jpg
   description: Une pince étau
-catégories:
+categories:
   - métal
 ---
 Page d'atelier du contenu d'exemple.

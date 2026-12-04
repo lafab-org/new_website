@@ -1,6 +1,6 @@
 ---
 title: Article en avant sur l'agenda
-résumé: Un article d'exemple, avec un résumé.
+resume: Un article d'exemple, avec un résumé.
 couverture:
   fichier: /actualites/photos/exemple.jpg
   description: Un autre rectangle gris

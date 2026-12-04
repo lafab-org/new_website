@@ -588,9 +588,9 @@ const listOf = (page, key) => {
 const isEvent = (p) => /^evenements\/[^/]+\.md$/.test(p) && p !== "evenements/index.md";
 // The events of a page, sorted by title, from the sample content.
 const eventsOf = (page) => {
-  const categories = listOf(page, "catégories");
+  const categories = listOf(page, "categories");
   return markdown("evenements").filter(isEvent)
-    .filter((e) => categories.includes(frontMatter(e, "catégorie")))
+    .filter((e) => categories.includes(frontMatter(e, "categorie")))
     .sort((a, b) => frontMatter(a, "title").localeCompare(frontMatter(b, "title"), "fr"));
 };
 // The items an event shows in a section `Les évènements`, in order, all
@@ -674,7 +674,7 @@ function checkNext(where, list, from, expected, all, eventPage = false) {
   return [k, end];
 }
 // The séances of a page that shows those of its catégories.
-const seancesOf = (page, all) => all.filter((s) => listOf(page, "catégories").includes(s.category));
+const seancesOf = (page, all) => all.filter((s) => listOf(page, "categories").includes(s.category));
 
 test("the page of the association shows, after its body, where to find it, its next séances, then its events", async () => {
   // /ui/page-de-lassociation/ordre
@@ -988,7 +988,7 @@ test("the events page shows a group per category with events, in order, each wit
   // /ui/page-des-evenements/groupes
   const categories = JSON.parse(readFileSync(join("src", "_data", "categories.json"), "utf8"));
   const events = markdown("evenements").filter(isEvent);
-  const of = (c) => events.filter((e) => frontMatter(e, "catégorie") === c.identifiant)
+  const of = (c) => events.filter((e) => frontMatter(e, "categorie") === c.identifiant)
     .sort((a, b) => frontMatter(a, "title").localeCompare(frontMatter(b, "title"), "fr"));
   const groups = categories.filter((c) => of(c).length > 0);
   assert.ok(groups.length > 1 && groups.length < categories.length, "the sample needs several categories with events, and one without");
@@ -1018,7 +1018,7 @@ test("the séances page shows, per category with events, each event sorted by ti
   const all = await seances();
   const names = all.map((s) => s.name);
   const events = markdown("evenements").filter(isEvent);
-  const of = (c) => events.filter((e) => frontMatter(e, "catégorie") === c.identifiant)
+  const of = (c) => events.filter((e) => frontMatter(e, "categorie") === c.identifiant)
     .sort((a, b) => frontMatter(a, "title").localeCompare(frontMatter(b, "title"), "fr"));
   const groups = categories.filter((c) => of(c).length > 0);
   assert.ok(groups.length < categories.length, "no category without event");
@@ -1081,7 +1081,7 @@ function checkArticles(where, list, from, pages) {
     assert.deepEqual(before, cover ? [cover] : [], `${at}: cover before its title`);
     const date = title + 1 + list.slice(title + 1).findIndex((i) => i.text);
     assert.ok(showsDay(list[date].text, articleDate(p)), `${at}: date after its title`);
-    const resume = frontMatter(p, "résumé");
+    const resume = frontMatter(p, "resume");
     if (resume) {
       assert.equal(list.slice(date + 1).find((i) => i.text)?.text, resume, `${at}: résumé after its date`);
       end = date + 1 + list.slice(date + 1).findIndex((i) => i.text === resume);
@@ -1102,7 +1102,7 @@ test("the news page shows each published article, most recent first: cover, titl
   assert.equal(new Set(pages.map(articleDate)).size, pages.length, "two published articles of the same date");
   assert.ok(pages.some((p) => descriptions(p, "couverture").length) && pages.some((p) => !descriptions(p, "couverture").length),
     "no published article with a cover and one without");
-  assert.ok(pages.some((p) => frontMatter(p, "résumé")) && pages.some((p) => !frontMatter(p, "résumé")),
+  assert.ok(pages.some((p) => frontMatter(p, "resume")) && pages.some((p) => !frontMatter(p, "resume")),
     "no published article with a résumé and one without");
   const { list, from } = afterBody("actualites.md");
   checkArticles("news page", list, from, pages);
@@ -1132,7 +1132,7 @@ test("the agenda and the home page show their articles in avant, in order, as on
   // /ui/page-de-lagenda/articles-en-avant
   const agenda = byDate(IN_AVANT_AGENDA);
   assert.ok(agenda.length > 1, "fewer than two articles in avant on the agenda");
-  assert.ok(agenda.some((p) => descriptions(p, "couverture").length && frontMatter(p, "résumé")),
+  assert.ok(agenda.some((p) => descriptions(p, "couverture").length && frontMatter(p, "resume")),
     "no article in avant with a cover and a résumé");
   const { list, from } = afterBody("agenda.md");
   checkArticles("agenda", list, from, agenda);

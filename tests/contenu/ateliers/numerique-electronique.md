@@ -1,7 +1,7 @@
 ---
 title: Atelier numérique
 accroche: Accroche de l'atelier numérique.
-catégories:
+categories:
   - numérique-électronique
 ---
 Page d'atelier du contenu d'exemple.

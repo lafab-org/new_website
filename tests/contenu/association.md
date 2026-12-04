@@ -1,6 +1,6 @@
 ---
 title: L'association
-catégories:
+categories:
   - association
 layout: association.njk
 ---

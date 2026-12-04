@@ -2,7 +2,7 @@
 titre: Autre objet d'exemple
 date: 2020-01-02
 auteur: Un autre membre
-catégories:
+categories:
   - métal
 photos:
   - fichier: /realisations/photos/autre.jpg

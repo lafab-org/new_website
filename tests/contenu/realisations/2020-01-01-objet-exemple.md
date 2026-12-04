@@ -2,7 +2,7 @@
 titre: Objet d'exemple
 date: 2020-01-01
 auteur: Un membre
-catégories:
+categories:
   - bois
 photos:
   - fichier: /realisations/photos/exemple.jpg
