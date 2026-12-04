@@ -2,7 +2,7 @@
 titre: "Aménagement de camionnette"
 date: 2019-09-04
 auteur: "Damien"
-catégories: ["bois"]
+categories: ["bois"]
 photos:
   - fichier: "/realisations/photos/amenagement-camionnette-1.jpg"
     description: "Intérieur de camionnette habillé de pin, avec banquette, coussins rayés et rangements."

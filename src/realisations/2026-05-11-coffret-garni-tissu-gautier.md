@@ -2,7 +2,7 @@
 titre: Coffret garni tissu
 date: 2026-05-11
 auteur: Gautier
-catégories:
+categories:
   - bois
   - matériaux-souples
 photos:

@@ -2,7 +2,7 @@
 titre: "Lampe d'ambiance"
 date: 2020-05-09
 auteur: "Serban"
-catégories: ["bois", "numérique-électronique"]
+categories: ["bois", "numérique-électronique"]
 photos:
   - fichier: "/realisations/photos/lampe-ambiance-1.jpg"
     description: "Lampe ronde en tranche de bois, éclairée de l'intérieur par une bande lumineuse."

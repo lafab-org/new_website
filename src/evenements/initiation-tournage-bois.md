@@ -2,7 +2,7 @@
 title: Initiation au tournage sur bois
 rendez-vous: sur demande
 horaire: à convenir
-catégorie: bois
+categorie: bois
 prix: 30 €
 couverture:
   fichier: /evenements/photos/bois-tournage.jpg

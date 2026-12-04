@@ -203,14 +203,14 @@ const frontMatter = (p, key) => asString(frontMatterData(p)[key]);
 // The strings of a front matter list, or a single value as a list of one.
 const frontMatterList = (p, key) => asList(frontMatterData(p)[key]);
 
-// The mise en avant of an article: `{ pages, début, fin }`, each as
+// The mise en avant of an article: `{ pages, debut, fin }`, each as
 // written, or undefined without one.
 const miseEnAvant = (p) => {
   const data = frontMatterData(p);
   if (!("mise-en-avant" in data)) return undefined;
   const m = isObject(data["mise-en-avant"]) ? data["mise-en-avant"] : {};
   const date = (key) => (m[key] == null ? undefined : asString(m[key]));
-  return { pages: asList(m.pages), début: date("début"), fin: date("fin") };
+  return { pages: asList(m.pages), debut: date("debut"), fin: date("fin") };
 };
 
 // A valid day written AAAA-MM-JJ.
@@ -230,8 +230,8 @@ const today = new Intl.DateTimeFormat("en-CA", {
 
 // An article is published unless its mise en avant starts after today.
 const published = (p) => {
-  const début = miseEnAvant(p)?.début;
-  return début === undefined || début <= today;
+  const debut = miseEnAvant(p)?.debut;
+  return debut === undefined || debut <= today;
 };
 
 // --- Reading the built pages ---------------------------------------------
@@ -334,7 +334,7 @@ function verifier() {
     // /model/page/titre
     if (frontMatter(p, "title") === "") signaler(source, "/model/page/titre", "le titre est vide.");
     // /model/page/categories
-    for (const c of frontMatterList(p, "catégories")) {
+    for (const c of frontMatterList(p, "categories")) {
       if (!categories.includes(c)) signaler(source, "/model/page/categories", `« ${c} » n'est pas une catégorie du site.`);
     }
   }
@@ -346,13 +346,13 @@ function verifier() {
       if (frontMatter(p, key) === "") signaler(source, "/model/evenement/renseigne", `\`${key}\` est vide.`);
     }
     // /model/evenement/categorie
-    const c = frontMatter(p, "catégorie");
+    const c = frontMatter(p, "categorie");
     if (!categories.includes(c)) signaler(source, "/model/evenement/categorie", `la catégorie « ${c} » n'est pas une catégorie du site.`);
   }
 
   // /model/realisation/categories
   for (const r of realisations()) {
-    for (const c of frontMatterList(r, "catégories")) {
+    for (const c of frontMatterList(r, "categories")) {
       if (!categories.includes(c)) signaler(join(SRC, r), "/model/realisation/categories", `« ${c} » n'est pas une catégorie du site.`);
     }
   }
@@ -372,9 +372,9 @@ function verifier() {
       if (!["accueil", "agenda"].includes(page)) invalide(`la page « ${page} » n'est ni \`accueil\` ni \`agenda\`.`);
     }
     if (!validDay(mise.fin)) invalide(`la fin « ${mise.fin ?? ""} » n'est pas une date \`AAAA-MM-JJ\` valide.`);
-    if (mise.début !== undefined) {
-      if (!validDay(mise.début)) invalide(`le début « ${mise.début} » n'est pas une date \`AAAA-MM-JJ\` valide.`);
-      else if (validDay(mise.fin) && mise.début > mise.fin) invalide("le début est après la fin.");
+    if (mise.debut !== undefined) {
+      if (!validDay(mise.debut)) invalide(`le début « ${mise.debut} » n'est pas une date \`AAAA-MM-JJ\` valide.`);
+      else if (validDay(mise.fin) && mise.debut > mise.fin) invalide("le début est après la fin.");
     }
   }
 
@@ -414,7 +414,7 @@ function verifier() {
   for (const r of realisations()) {
     const source = join(SRC, r);
     // /model/realisation/une-categorie
-    if (frontMatterList(r, "catégories").length === 0) signaler(source, "/model/realisation/une-categorie", "la réalisation n'a aucune catégorie.");
+    if (frontMatterList(r, "categories").length === 0) signaler(source, "/model/realisation/une-categorie", "la réalisation n'a aucune catégorie.");
     // /model/realisation/une-photo
     const photos = frontMatterData(r).photos;
     if (!Array.isArray(photos) || photos.length === 0) signaler(source, "/model/realisation/une-photo", "la réalisation n'a aucune photo.");

@@ -2,7 +2,7 @@
 title: Accompagnement en menuiserie
 rendez-vous: sur demande, les jeudis
 horaire: 13h - 16h
-catégorie: bois
+categorie: bois
 prix: 30 €
 couverture:
   fichier: /evenements/photos/bois-accompagnement.jpg

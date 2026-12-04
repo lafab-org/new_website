@@ -5,7 +5,7 @@ const jourIso = (d) => (d instanceof Date ? d.toISOString().slice(0, 10) : Strin
 
 // Published unless its mise en avant starts after the day of the build.
 const publie = (data) => {
-  const debut = data["mise-en-avant"]?.["début"];
+  const debut = data["mise-en-avant"]?.["debut"];
   return debut == null || jourIso(debut) <= data.jourConstruction;
 };
 

@@ -4,7 +4,7 @@ accroche: Découvrez l'atelier menuiserie et apprenez à utiliser l'outillage
   électroportatif !
 rendez-vous: date variable
 horaire: 18h30 - 21h30
-catégorie: bois
+categorie: bois
 prix: 30 €
 couverture:
   fichier: /evenements/photos/bois-electroportatif.jpg

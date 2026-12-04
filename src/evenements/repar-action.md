@@ -3,7 +3,7 @@ title: Atelier Répar'Action
 accroche: Redonnez une deuxième vie à vos objets ! Plutôt que de jeter, ici on répare !
 rendez-vous: tous les premiers jeudis du mois
 horaire: 18h - 20h
-catégorie: numérique-électronique
+categorie: numérique-électronique
 prix: gratuite et ouverte à tous
 couverture:
   fichier: /evenements/photos/num-reparaction-vue-large.jpg

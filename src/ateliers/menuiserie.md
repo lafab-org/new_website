@@ -2,7 +2,7 @@
 title: La menuiserie
 accroche: Scier, raboter, tourner et assembler le bois, sur des machines
   professionnelles.
-catégories:
+categories:
   - bois
 couverture:
   fichier: /ateliers/photos/bois-atelier-2016.jpg

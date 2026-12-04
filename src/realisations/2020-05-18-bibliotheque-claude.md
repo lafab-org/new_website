@@ -2,7 +2,7 @@
 titre: "Bibliothèque"
 date: 2020-05-18
 auteur: "Claude"
-catégories: ["bois"]
+categories: ["bois"]
 photos:
   - fichier: "/realisations/photos/bibliotheque-claude-1.jpg"
     description: "Bibliothèque murale en pin aux caissons décalés, remplie de livres."

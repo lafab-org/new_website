@@ -1,7 +1,7 @@
 ---
 title: Le numérique et l'électronique
 accroche: Souder des circuits, imprimer en 3D et découper au laser.
-catégories:
+categories:
   - numérique-électronique
 couverture:
   fichier: /ateliers/photos/num-impression3d.jpg

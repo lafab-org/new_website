@@ -2,7 +2,7 @@
 title: Accompagnement en couture
 rendez-vous: sur demande
 horaire: à convenir
-catégorie: matériaux-souples
+categorie: matériaux-souples
 prix: 55 €
 couverture:
   fichier: /evenements/photos/msouple-accompagnement.jpg

@@ -1,6 +1,6 @@
 ---
 title: Pause hivernale de la cordonnerie
-résumé: Les séances d'auto-réparation en cordonnerie s'arrêtent du 19 novembre
+resume: Les séances d'auto-réparation en cordonnerie s'arrêtent du 19 novembre
   2026 au 25 février 2027 inclus, et reprennent le jeudi 4 mars 2027.
 mise-en-avant:
   pages:

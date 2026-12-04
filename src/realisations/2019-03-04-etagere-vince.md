@@ -2,7 +2,7 @@
 titre: "Étagère"
 date: 2019-03-04
 auteur: "Vince"
-catégories: ["bois"]
+categories: ["bois"]
 photos:
   - fichier: "/realisations/photos/etagere-vince-1.jpg"
     description: "Tablette en bois suspendue au mur par des cordelettes et des taquets en bois."

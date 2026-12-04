@@ -2,7 +2,7 @@
 title: Atelier matériaux souples
 accroche: Coudre, retoucher et réparer le tissu et le cuir, de la couture à la
   cordonnerie.
-catégories:
+categories:
   - matériaux-souples
 couverture:
   fichier: /ateliers/photos/msouple-couture-outils.jpg

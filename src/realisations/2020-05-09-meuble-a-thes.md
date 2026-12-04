@@ -2,7 +2,7 @@
 titre: "Meuble à thés"
 date: 2022-05-06
 auteur: "Benjamin"
-catégories: ["bois"]
+categories: ["bois"]
 photos:
   - fichier: "/realisations/photos/meuble-a-thes-1.jpg"
     description: "Deux étagères murales en bois clair, garnies de bocaux d'épices."

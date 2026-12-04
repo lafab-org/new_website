@@ -3,7 +3,7 @@ title: "Initiation à la découpe laser"
 accroche: "Initiation obligatoire pour utiliser la découpeuse laser en autonomie."
 rendez-vous: "date variable"
 horaire: "variable"
-catégorie: "numérique-électronique"
+categorie: "numérique-électronique"
 prix: "30 €"
 couverture:
   fichier: /evenements/photos/num-laser-decoupe.jpg

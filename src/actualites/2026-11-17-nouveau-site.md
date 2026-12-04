@@ -1,6 +1,6 @@
 ---
 title: "Le nouveau site de La Fabrique"
-résumé: "La Fabrique a un nouveau site : ses ateliers, son agenda et les réalisations de ses membres, lisibles d'abord sur le téléphone."
+resume: "La Fabrique a un nouveau site : ses ateliers, son agenda et les réalisations de ses membres, lisibles d'abord sur le téléphone."
 ---
 
 La Fabrique change de site. Vous y trouvez la présentation de chaque

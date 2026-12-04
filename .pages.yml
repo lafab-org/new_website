@@ -61,7 +61,7 @@ content:
         required: true
         options:
           maxlength: 70
-      - name: résumé
+      - name: resume
         label: Résumé
         description: Ce dont parle l'article, en une ou deux phrases.
         type: text
@@ -99,7 +99,7 @@ content:
                   label: Agenda
           # Strings, not dates: Pages CMS fails on save when a date field
           # sits in an absent object (date-fns parse of undefined).
-          - name: début
+          - name: debut
             label: Début
             description: Au format AAAA-MM-JJ ; sans début, dès la publication.
             type: string
@@ -158,7 +158,7 @@ content:
         description: Qui l'a faite.
         type: string
         required: true
-      - name: catégories
+      - name: categories
         label: Catégories
         description: Au moins une.
         type: select
@@ -210,7 +210,7 @@ content:
     operations:
       rename: false
     view:
-      fields: [title, catégorie]
+      fields: [title, categorie]
       primary: title
     fields:
       - name: title
@@ -234,7 +234,7 @@ content:
         description: À quelle heure, par exemple « 18h - 20h ».
         type: string
         required: true
-      - name: catégorie
+      - name: categorie
         label: Catégorie
         type: select
         required: true
@@ -323,7 +323,7 @@ content:
         required: true
         options:
           maxlength: 70
-      - name: catégories
+      - name: categories
         label: Catégories
         description: Celles dont la page montre les évènements et les séances, pour une page qui en montre, comme celle de l'association.
         type: select
@@ -463,7 +463,7 @@ content:
         description: Une phrase d'appel, sous le nom de l'atelier sur l'accueil.
         type: string
         required: true
-      - name: catégories
+      - name: categories
         label: Catégories
         description: Celles dont la page montre les évènements et les séances.
         type: select

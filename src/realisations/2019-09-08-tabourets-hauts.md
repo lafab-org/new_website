@@ -2,7 +2,7 @@
 titre: "Tabourets hauts"
 date: 2019-09-08
 auteur: "Arnaud"
-catégories: ["bois"]
+categories: ["bois"]
 photos:
   - fichier: "/realisations/photos/tabourets-hauts-1.jpg"
     description: "Deux tabourets hauts en pin, à l'assise en bois de bout, devant un comptoir."

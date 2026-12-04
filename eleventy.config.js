@@ -150,7 +150,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("enAvant", (articles, page) => (articles ?? []).filter((a) => {
     const m = a.data["mise-en-avant"];
     if (!m || ![].concat(m.pages ?? []).includes(page)) return false;
-    return (m["début"] == null || jourIso(m["début"]) <= jourConstruction) && jourConstruction <= jourIso(m.fin);
+    return (m["debut"] == null || jourIso(m["debut"]) <= jourConstruction) && jourConstruction <= jourIso(m.fin);
   }));
   // A front matter value by its name, for names Nunjucks cannot write
   // as a variable (`rendez-vous`).
@@ -176,7 +176,7 @@ export default function (eleventyConfig) {
     const categories = api.getAll()[0]?.data.categories ?? [];
     return categories.map((c) => ({
       nom: c.nom,
-      pages: all.filter((e) => e.data["catégorie"] === c.identifiant),
+      pages: all.filter((e) => e.data["categorie"] === c.identifiant),
     })).filter((g) => g.pages.length > 0);
   });
   eleventyConfig.addCollection("evenements", events);
@@ -234,7 +234,7 @@ export default function (eleventyConfig) {
   // The events of the given categories.
   eleventyConfig.addFilter("deCategories", (list, categories) => {
     const ids = asList(categories);
-    return (list ?? []).filter((e) => ids.includes(e.data["catégorie"]));
+    return (list ?? []).filter((e) => ids.includes(e.data["categorie"]));
   });
   // The séances of the event whose page is `evenements/<nom>.md`.
   eleventyConfig.addFilter("seancesDe", (list, nom) =>

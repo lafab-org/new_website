@@ -3,7 +3,7 @@ title: "Initiation : débiter du bois, les scies"
 accroche: Initiation obligatoire pour utiliser la scie à format en autonomie.
 rendez-vous: date variable
 horaire: 18h45 - 21h15
-catégorie: bois
+categorie: bois
 prix: 30 €
 couverture:
   fichier: /evenements/photos/bois-initiation-scie.jpeg

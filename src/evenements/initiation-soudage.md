@@ -3,7 +3,7 @@ title: Initiation au soudage à l'électrode enrobée
 accroche: "Initiation au soudage pour les débutants : principes généraux et pratique."
 rendez-vous: date variable
 horaire: 14h - 17h
-catégorie: métal
+categorie: métal
 prix: 30 €
 couverture:
   fichier: /evenements/photos/metal-soudage.jpg

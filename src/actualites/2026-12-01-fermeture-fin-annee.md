@@ -1,9 +1,9 @@
 ---
 title: "Fermeture de fin d'année"
-résumé: "La Fabrique ferme pour les fêtes, du 21 décembre 2026 au 3 janvier 2027 inclus."
+resume: "La Fabrique ferme pour les fêtes, du 21 décembre 2026 au 3 janvier 2027 inclus."
 mise-en-avant:
   pages: ["accueil", "agenda"]
-  début: 2026-12-01
+  debut: 2026-12-01
   fin: 2027-01-03
 ---
 

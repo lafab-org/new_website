@@ -3,7 +3,7 @@ title: "Initiation : fabrication d'un jeu de Tock"
 accroche: Découvrez l'atelier menuiserie en fabriquant un jeu de Tock, et repartez avec !
 rendez-vous: date variable
 horaire: 18h - 21h
-catégorie: bois
+categorie: bois
 prix: 45 €
 couverture:
   fichier: /evenements/photos/bois-jeu-de-tock.jpg

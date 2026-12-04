@@ -1,7 +1,7 @@
 ---
 title: La métallerie
 accroche: Découper, souder, plier et assembler le métal, et réparer son vélo.
-catégories:
+categories:
   - métal
 couverture:
   fichier: /ateliers/photos/metal-meuleuse.jpg

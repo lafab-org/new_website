@@ -4,7 +4,7 @@ accroche: Apprenez la technique japonaise du boro pour réparer vos vêtements e
   accessoires en les sublimant !
 rendez-vous: tous les deuxièmes jeudis du mois
 horaire: 17h - 19h
-catégorie: matériaux-souples
+categorie: matériaux-souples
 prix: 1 ticket La Fabrique, à payer sur place, sans inscription, pour les
   adhérents à jour de l'association (10 € pour un an)
 couverture:
