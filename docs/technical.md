@@ -124,7 +124,8 @@
 - `npm run verifier` vérifie le contenu du site déjà construit : il lit
   `src/` et `_site/`, sans construire le site, et sans dépendance
   supplémentaire.
-- Il vérifie chaque invariant étiqueté de `model.md`, sur les pages
+- Il vérifie chaque invariant de `model.md` dont l'étiquette ne
+  commence pas par `!`, sur les pages
   énumérées sur `src/`, hors les fichiers des réalisations et ceux des
   articles non publiés le jour où il s'exécute, chacune lue dans son
   fichier de `_site/`, et sur les fichiers de `src/`, ceux de données
@@ -164,13 +165,13 @@
   `.env` ne les donne pas.
 - Le contenu d'exemple respecte les invariants de `model.md`, n'a
   aucune donnée personnelle, et réunit les cas que demandent les
-  affirmations étiquetées.
-- Une affirmation de `ui.md` ou d'`operations.md` porte une étiquette
-  si les tests peuvent l'observer dans les fichiers construits à
-  partir du contenu d'exemple : présence, ordre, texte, liens et
-  attributs des éléments. Un invariant de `model.md` porte une
-  étiquette si `npm run verifier` peut le vérifier. Les autres
-  affirmations se terminent par `(not testable)`. L'apparence selon
+  affirmations dont l'étiquette ne commence pas par `!`.
+- Une affirmation de `ui.md` ou d'`operations.md` est testée si les
+  tests peuvent l'observer dans les fichiers construits à partir du
+  contenu d'exemple : présence, ordre, texte, liens et attributs des
+  éléments. Un invariant de `model.md` est vérifié si `npm run
+  verifier` peut le vérifier. L'étiquette des autres affirmations
+  commence par `!`. L'apparence selon
   `design.md` et le contenu des pages selon `contents.md` se vérifient
   à la relecture.
 - Les tests ne testent pas leurs propres fonctions d'aide.

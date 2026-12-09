@@ -23,26 +23,26 @@ Inputs, de l'environnement ou du fichier `.env` :
 - `TIBILLET_API_KEY: optional string`
 
 Cases:
-1. L'`accueil` du site ne respecte pas /model/site/blocs ou
+1. [!accueil-invalide] L'`accueil` du site ne respecte pas /model/site/blocs ou
    /model/site/corps, ou
    l'un de ses blocs ne respecte pas /model/bloc/section : la
-   construction échoue, et `_site/` est inchangé (not testable).
+   construction échoue, et `_site/` est inchangé.
 2. [fichier] `TIBILLET_FICHIER` donné, ce qu'exporte son module se lit
    comme des évènements et des réservations de TiBillet, et chaque
    évènement qui donne une séance a un `name`, un `startDate` et une
    `url` : les séances sont lues dans ce module, sur tous ses
    évènements.
-3. `TIBILLET_FICHIER` donné, dans les autres cas : la construction
-   échoue, et `_site/` est inchangé (not testable).
-4. `TIBILLET_URL` et `TIBILLET_API_KEY` donnés, TiBillet répond sans
+3. [!fichier-invalide] `TIBILLET_FICHIER` donné, dans les autres cas : la
+   construction échoue, et `_site/` est inchangé.
+4. [!tibillet] `TIBILLET_URL` et `TIBILLET_API_KEY` donnés, TiBillet répond sans
    erreur à toutes les requêtes, celle des évènements et celles des
    réservations, et chaque évènement qui donne une séance a un `name`,
    un `startDate` et une `url` : les séances sont lues sur TiBillet,
    sur les évènements qu'il donne dont le `endDate`, ou à défaut le
-   `startDate`, n'est pas passé (not testable).
-5. `TIBILLET_URL` et `TIBILLET_API_KEY` donnés, dans les autres cas :
-   la construction échoue, et `_site/` est inchangé (not testable).
-6. Sinon : aucune séance (not testable).
+   `startDate`, n'est pas passé.
+5. [!tibillet-invalide] `TIBILLET_URL` et `TIBILLET_API_KEY` donnés, dans
+   les autres cas : la construction échoue, et `_site/` est inchangé.
+6. [!sans-tibillet] Sinon : aucune séance.
 
 Then:
 - [generee] Après les cas 2, 4 et 6 : le résultat est le site généré
@@ -54,12 +54,12 @@ Then:
   illustration, ainsi que l'icône du site, `favicon.svg` et `favicon.ico` ;
   `index.md` donne `_site/index.html`. Les `séances` du site sont les séances lues, et
   son `jour` celui de la construction, à Paris.
-- Après les cas 2, 4 et 6 : le `tirage` du site est tiré au hasard à
-  chaque construction, parmi ceux que /model/site/tirage permet (not
-  testable).
+- [!tirage] Après les cas 2, 4 et 6 : le `tirage` du site est tiré au
+  hasard à chaque construction, parmi ceux que /model/site/tirage permet.
 - [non-publie] Après les cas 2, 4 et 6 : la page d'un article non
-  publié n'est pas dans `_site/`. Celles de ses photos qu'aucune page
-  construite ne montre n'y sont pas non plus (not testable).
+  publié n'est pas dans `_site/`.
+- [!photos-non-publiees] Après les cas 2, 4 et 6 : les photos d'un article
+  non publié qu'aucune page construite ne montre ne sont pas dans `_site/`.
 - [seance] Un évènement de TiBillet donne une séance quand l'un de ses
   `keywords` est l'identifiant d'une catégorie du site ; les autres sont
   ignorés. Sa séance a, aux dates et heures de Paris :

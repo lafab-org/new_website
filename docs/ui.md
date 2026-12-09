@@ -36,8 +36,8 @@ lien en cliquant dessus.
     son nom court, vers sa page ;
   - `L'association`, vers `/association`.
 
-Dans un menu, l'entrée qui mène à la page affichée est mise en
-évidence (not testable).
+[!page-affichee] Dans un menu, l'entrée qui mène à la page affichée est
+mise en évidence.
 
 ## Pied de page
 
@@ -83,11 +83,11 @@ ordre, selon son type :
 - [semaine] `semaine` : le sous-titre `Les 7 prochains jours`, puis :
   - [seances-semaine] Le nom de chaque séance des 7 prochains jours.
   - [jours] Elles sont groupées par jour comme sur /ui/page-de-lagenda.
-  - Sans séance des 7 prochains jours, le texte
-    `Aucune séance dans les 7 prochains jours.` (not testable).
+  - [!aucune-seance] Sans séance des 7 prochains jours, le texte
+    `Aucune séance dans les 7 prochains jours.`
   - [lien-agenda] Un lien `Tout l'agenda` vers `/agenda`.
 - `realisations` :
-  - Sans réalisation dans le `tirage`, rien (not testable).
+  - [!sans-realisation] Sans réalisation dans le `tirage`, rien.
   - [realisations] Sinon, le sous-titre `Des réalisations`, puis :
     - Chaque réalisation du `tirage` du site, dans son ordre : sa
       première photo, avec sa description pour texte alternatif, puis
@@ -208,8 +208,8 @@ nouvel onglet.
 - [jours] Les séances sont groupées par jour, chaque jour en
   sous-titre, ses séances sous la forme de /ui/seance, dans l'ordre des
   `séances` du site.
-- Sans séance, le texte `Aucune séance prévue pour l'instant.` (not
-  testable).
+- [!aucune-seance] Sans séance, le texte
+  `Aucune séance prévue pour l'instant.`
 
 ## Page des évènements
 
@@ -266,8 +266,8 @@ Après le corps de la page :
   - son titre, en sous-titre, en lien vers sa page ;
   - sa date, par exemple `13 janvier 2015` ;
   - son résumé, s'il en a un.
-- Sans article publié, le texte `Aucune actualité pour l'instant.` (not
-  testable).
+- [!aucune-actualite] Sans article publié, le texte
+  `Aucune actualité pour l'instant.`
 
 ## Page d'article
 
@@ -283,7 +283,7 @@ description pour texte alternatif ; après le corps, un lien
 ## Articles en avant
 
 Une section, montrée par une page pour une liste d'articles :
-- sans article, rien (not testable) ;
+- [!sans-article] sans article, rien ;
 - [articles] sinon, chaque article de la liste, dans son ordre, avec le
   même contenu que sur /ui/page-des-actualites.
 

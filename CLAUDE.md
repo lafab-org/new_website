@@ -22,10 +22,10 @@ For a content-heavy project, the specification includes `docs/contents.md`:
   objectives, as `design.md` is checked by eye, never by tests.
 - Tests validate the code on the sample content of `tests/contenu/`,
   built outside `_site/`, as `technical.md` describes. A statement of
-  `ui.md` or `operations.md` gets a tag only if the tests can observe
+  `ui.md` or `operations.md` is tested only if the tests can observe
   it in the files built from that content, and an invariant of
-  `model.md` only if `npm run verifier` can check it; otherwise it
-  ends with `(not testable)`. Never add a test of a kind the policy
+  `model.md` only if `npm run verifier` can check it; otherwise its
+  tag starts with `!`. Never add a test of a kind the policy
   does not name, nor a test of a test helper.
 - The coverage check of the tests is
   `check.py tests tests scripts/verifier.mjs`: the verifier counts as

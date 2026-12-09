@@ -108,7 +108,7 @@ Une date d'une activité de La Fabrique, lue sur TiBillet.
 - `début: time`, l'heure où elle commence, à l'heure de Paris.
 - `fin: optional time`, l'heure où elle finit, à l'heure de Paris.
 - `catégorie: string`, la catégorie dont elle relève.
-  - L'identifiant d'une catégorie du site (not testable).
+  - [!categorie-du-site] L'identifiant d'une catégorie du site.
 - `évènement: optional /model/evenement`, l'évènement dont elle est une
   date.
 - `accès: optional one of libre, sur-place, réservation-gratuite, réservation-payante`,
@@ -145,9 +145,12 @@ donne ses champs sous leurs noms, une photo par élément de `photos`.
 Une actualité de La Fabrique. Chaque fichier Markdown directement dans
 `actualites/` de `src/` est la page d'un article, avec ses photos dans
 `actualites/photos/`. Son front matter donne `resume`, `couverture` et
-`mise-en-avant` sous leurs noms. Le corps de sa page peut montrer des
-photos de ce dossier, chacune par son chemin, comme le `fichier` d'une
-/model/photo, avec sa description pour texte alternatif (not testable).
+`mise-en-avant` sous leurs noms.
+
+[!photos-du-corps] Le corps de sa page peut montrer des photos de ce
+dossier, chacune par son chemin, comme le `fichier` d'une /model/photo,
+avec sa description pour texte alternatif.
+
 Ses photos sont sa couverture et celles que montre son corps.
 
 - `page: /model/page`, sa page.
