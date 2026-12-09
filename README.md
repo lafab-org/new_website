@@ -26,7 +26,7 @@ enregistrement est un commit sur `main`, qui lance le déploiement.
 Le site est publié sur GitHub Pages à l'adresse
 <https://nouveau.lafab.org/>, par le workflow
 `.github/workflows/deploiement.yml`. Il se reconstruit à chaque push
-sur `main`, chaque nuit à 3 h UTC (pour l'agenda et les articles en
+sur `main`, chaque nuit à 2 h 37 UTC (pour l'agenda et les articles en
 avant), et à la demande. Si les tests ou la construction échouent,
 rien n'est publié : la version précédente reste en ligne, et GitHub
 envoie un courriel d'échec.
