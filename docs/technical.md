@@ -50,8 +50,9 @@
   `lafab-org/new_website`, à l'adresse `https://nouveau.lafab.org/`,
   servi à la racine du domaine.
 - Un workflow GitHub Actions déploie le site : à chaque push sur
-  `main`, chaque jour à 3 h UTC (4 h ou 5 h à Paris), et à la demande
-  depuis l'onglet Actions.
+  `main`, chaque jour à 2 h 37 UTC (3 h 37 ou 4 h 37 à Paris), et à la
+  demande depuis l'onglet Actions. GitHub peut lancer le déploiement
+  quotidien en retard.
 - Il lance `npm test`, construit le site avec l'API de TiBillet, en
   vérifie le contenu par `npm run verifier`, puis le publie. Il garde
   `.cache/` d'un déploiement à l'autre. Si une étape
